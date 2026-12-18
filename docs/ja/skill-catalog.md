@@ -10,7 +10,7 @@ permalink: /ja/skill-catalog/
 # スキル一覧
 {: .no_toc }
 
-全85個のClaude Trading Skillsをカテゴリ別に紹介します。各スキルのAPI要件バッジで、利用に必要な外部サービスをすぐに確認できます。
+全86個のClaude Trading Skillsをカテゴリ別に紹介します。各スキルのAPI要件バッジで、利用に必要な外部サービスをすぐに確認できます。
 {: .fs-6 .fw-300 }
 
 > 検索は英語スキル名（"CANSLIM", "VCP", "FinViz"等）での検索を推奨します。日本語の部分一致検索は制限があります。
@@ -92,6 +92,7 @@ permalink: /ja/skill-catalog/
 | `market-top-detector` | `workflow_step` | — |
 | `mt5-robot-tester` | `research_only` | — |
 | `news-reaction-failure-analyzer` | `workflow_step` | — |
+| `nse-paper-trader` | `standalone` | Self-contained paper-trading ledger for Indian cash equities; it reads its own price file and writes its own reports without consuming or producing other skills' report contracts. |
 | `options-strategy-advisor` | `standalone` | Provides self-contained options education, pricing, and scenario analysis. |
 | `pair-trade-screener` | `standalone` | Screens and analyzes pair-trade candidates as a self-contained tool. |
 | `parabolic-short-trade-planner` | `standalone` | Runs its own screening and conditional short-planning lifecycle. |
@@ -204,6 +205,7 @@ permalink: /ja/skill-catalog/
 | **[Exit Manager]({{ '/ja/skills/exit-manager/' | relative_url }})** | 保存した買いポジションの決済ルールを評価し、発注せずに判定と理由を出力。 | <span class="badge badge-free">API不要</span> |
 | **Portfolio Manager** | Alpaca MCP Serverでリアルタイム保有データを取得。資産配分、リスク指標、HOLD/ADD/TRIM/SELL推奨を生成 | <span class="badge badge-optional">Alpaca任意</span> |
 | **[Trader Memory Core]({{ '/ja/skills/trader-memory-core/' | relative_url }})** | 投資仮説のライフサイクルを永続追跡。スクリーナー出力をIDEAとして登録し、ENTRY_READY→ACTIVE→CLOSEDのステート遷移、ポジションサイジング付与、レビュースケジュール、MAE/MFE付きポストモーテム生成をサポート | <span class="badge badge-optional">FMP任意</span> |
+| **[NSE Paper Trader]({{ '/ja/skills/nse-paper-trader/' | relative_url }})** | NSE/BSEの現物株をルピー建ての仮想台帳でペーパートレードします。日足は無料のYahoo Finance公開チャートデータ（非公式）を使用。Claudeが提案し、ユーザーが承認した取引のみを記録し、損切り・利確アラートと勝率レポートを出力します。ブローカーへのログインや発注経路はありません。Experimental | <span class="badge badge-free">API不要</span> |
 | **[Trade Performance Coach]({{ '/ja/skills/trade-performance-coach/' | relative_url }})** | クローズドトレード・部分クローズ・月次集計をプロセス／リスク／執行／行動パターン／レビュー品質の5軸でレビューし、OK/WARN/REVIEW_REQUIRED/RULE_VIOLATION/COOL_DOWN の verdict と次セッション運用ルール、人間判断ゲートを生成するポストトレードコーチ。Beta。 | <span class="badge badge-free">API不要</span> |
 | **[Drawdown Circuit Breaker]({{ '/ja/skills/drawdown-circuit-breaker/' | relative_url }})** | trader-memory-coreの状態を読み、実現損益・連敗・週次/月次ドローダウンから TRADING_ALLOWED / COOLDOWN / HALTED を返す口座レベルの新規リスクゲート | <span class="badge badge-free">API不要</span> |
 | **[Weekly Performance Digest]({{ '/ja/skills/weekly-performance-digest/' | relative_url }})** | クローズドトレードから週次パフォーマンスサマリを生成。勝率・期待値・プロフィットファクター・Rマルチプル・MAE/MFE と、ソーススキル／エグジット理由／テシスタイプ／セクター／メカニズム別の勝敗パターン分析を出力。ローカル計算のみ | <span class="badge badge-free">API不要</span> |
@@ -411,5 +413,6 @@ permalink: /ja/skill-catalog/
 | VCP Screener | 必須 | - | - |
 | Volatility Target Sizer | - | - | - |
 | Weekly Performance Digest | - | - | - |
+| NSE Paper Trader | - | - | - |
 
 「-」は不要を意味します。「必須」はそのプロバイダーなしでは実行できないこと、「推奨」は代替手段があるものの優先される経路であること、「任意」は機能強化にのみ使用することを意味します。

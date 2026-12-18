@@ -960,6 +960,31 @@
       "timeframe": "event-driven"
     },
     {
+      "category": "trade-memory",
+      "difficulty": "beginner",
+      "display_name": "NSE Paper Trader",
+      "id": "nse-paper-trader",
+      "integrations": [
+        {
+          "id": "yahoo_chart",
+          "requirement": "optional",
+          "type": "market_data"
+        },
+        {
+          "id": "local_calculation",
+          "requirement": "not_required",
+          "type": "calculation"
+        }
+      ],
+      "operational_role": {
+        "rationale": "Self-contained paper-trading ledger for Indian cash equities; it reads its own price file and writes its own reports without consuming or producing other skills' report contracts.",
+        "type": "standalone"
+      },
+      "status": "experimental",
+      "summary": "Keeps a virtual INR ledger for NSE/BSE cash equities so suggested trades can be practised with no broker login or order path; fetches free daily prices from Yahoo Finance's public chart endpoint and reports P&L, stop/target alerts and win rate.",
+      "timeframe": "daily"
+    },
+    {
       "category": "advanced-satellite",
       "difficulty": "advanced",
       "display_name": "Options Strategy Advisor",

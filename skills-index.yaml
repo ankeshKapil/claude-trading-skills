@@ -196,6 +196,37 @@ skills:
   - rebalance_decision
   - trade_quantity
   workflows: []
+- id: nse-paper-trader
+  display_name: NSE Paper Trader
+  category: trade-memory
+  status: experimental
+  operational_role:
+    type: standalone
+    rationale: Self-contained paper-trading ledger for Indian cash equities; it reads its
+      own price file and writes its own reports without consuming or producing other
+      skills' report contracts.
+  summary: Keeps a virtual INR ledger for NSE/BSE cash equities so suggested trades can
+    be practised with no broker login or order path; fetches free daily prices from
+    Yahoo Finance's public chart endpoint and reports P&L, stop/target alerts and win rate.
+  timeframe: daily
+  difficulty: beginner
+  integrations:
+  - id: yahoo_chart
+    type: market_data
+    requirement: optional
+    note: Free public Yahoo Finance chart endpoint, no key; unofficial, NSE/BSE daily OHLCV
+  - id: local_calculation
+    type: calculation
+    requirement: not_required
+    note: Paper ledger is pure local calculation on a JSON file; works offline with --price
+  inputs:
+  - nse_symbols
+  - paper_trade_instruction
+  outputs:
+  - nse_prices_json
+  - paper_ledger
+  - paper_trading_report
+  workflows: []
 - id: backtest-expert
   display_name: Backtest Expert
   category: strategy-research
