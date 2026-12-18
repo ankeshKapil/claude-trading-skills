@@ -19,7 +19,7 @@ Snapshot as of: `2026-11-17T15:35:54Z`
 
 | Total | production | beta | Knowledge-only | Executable | With tests | Without tests |
 |---:|---:|---:|---:|---:|---:|---:|
-| 85 | 63 | 16 | 3 | 82 | 82 | 0 |
+| 86 | 63 | 16 | 3 | 83 | 83 | 0 |
 
 ## Test coverage
 
@@ -38,7 +38,7 @@ Snapshot as of: `2026-11-17T15:35:54Z`
 | FMP | 35 |
 | FINVIZ | 4 |
 | ALPACA | 2 |
-| other external provider | 8 |
+| other external provider | 9 |
 | offline (no external data source) | 40 |
 
 ## Beta pipeline
@@ -112,6 +112,7 @@ Snapshot as of: `2026-11-17T15:35:54Z`
 | **Market Top Detector** (`market-top-detector`) | production | yes | yes | 88.9% |
 | **MT5 Robot Tester** (`mt5-robot-tester`) | beta | yes | yes | 79.0% |
 | **News Reaction Failure Analyzer** (`news-reaction-failure-analyzer`) | production | yes | yes | 92.7% |
+| **NSE Paper Trader** (`nse-paper-trader`) | other (experimental) | yes | yes | not yet measured |
 | **Options Strategy Advisor** (`options-strategy-advisor`) | production | yes | yes | 80.2% |
 | **Pair Trade Screener** (`pair-trade-screener`) | production | yes | yes | 94.8% |
 | **Parabolic Short Trade Planner** (`parabolic-short-trade-planner`) | production | yes | yes | 79.1% |
