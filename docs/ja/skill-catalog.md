@@ -10,7 +10,7 @@ permalink: /ja/skill-catalog/
 # スキル一覧
 {: .no_toc }
 
-全86個のClaude Trading Skillsをカテゴリ別に紹介します。各スキルのAPI要件バッジで、利用に必要な外部サービスをすぐに確認できます。
+全87個のClaude Trading Skillsをカテゴリ別に紹介します。各スキルのAPI要件バッジで、利用に必要な外部サービスをすぐに確認できます。
 {: .fs-6 .fw-300 }
 
 > 検索は英語スキル名（"CANSLIM", "VCP", "FinViz"等）での検索を推奨します。日本語の部分一致検索は制限があります。
@@ -93,6 +93,7 @@ permalink: /ja/skill-catalog/
 | `mt5-robot-tester` | `research_only` | — |
 | `news-reaction-failure-analyzer` | `workflow_step` | — |
 | `nse-paper-trader` | `standalone` | Self-contained paper-trading ledger for Indian cash equities; it reads its own price file and writes its own reports without consuming or producing other skills' report contracts. |
+| `nse-swing-screener` | `standalone` | Screens a saved NSE prices file on demand and writes its own report; the user chooses which candidates, if any, to record in the paper ledger. |
 | `options-strategy-advisor` | `standalone` | Provides self-contained options education, pricing, and scenario analysis. |
 | `pair-trade-screener` | `standalone` | Screens and analyzes pair-trade candidates as a self-contained tool. |
 | `parabolic-short-trade-planner` | `standalone` | Runs its own screening and conditional short-planning lifecycle. |
@@ -143,6 +144,7 @@ permalink: /ja/skill-catalog/
 | **CANSLIM Screener** | William O'NeilのCANSLIM手法で成長株を7コンポーネントスコアリング。四半期決算、年次成長、新高値、需給、リーダーシップ、機関投資家、市場方向を分析 | <span class="badge badge-api">FMP必須</span> |
 | **VCP Screener** | Mark MinerviniのVolatility Contraction Pattern を、S&P 500 か米国の上場株全体から検出。広い候補の層（ゆるめた VCP、カップ・ウィズ・ハンドル、急騰後の短いベース）、先に見る Focus List、今日の上抜けの表を出し、Finviz のチャートの URL も付く | <span class="badge badge-api">FMP必須</span> |
 | **[Relative Strength Ranker]({{ '/ja/skills/relative-strength-ranker/' | relative_url }})** | 明示した米国株リスト全体を、営業日を揃えた調整済み価格と複数期間リターンで順位付け。実際の0〜100パーセンタイル、表示フィルター後も保持する元の順位、取得範囲の監査を提供。保存済みスナップショットで計算でき、FMP取得は任意。Beta | <span class="badge badge-optional">FMP任意</span> |
+| **[NSE Swing Screener]({{ '/ja/skills/nse-swing-screener/' | relative_url }})** | 保存済みの日足ファイル（nse-paper-trader経由の無料・非公式Yahoo Financeデータ）からNSE銘柄のウォッチリストをオフラインでスクリーニングします。トレンドテンプレート、銘柄間RSパーセンタイル、NIFTYBEESによる地合い判定を行い、ピボット直下のタイトなベースと20日・50日線への押し目を抽出。ペーパートレード用のプラン（10日安値下の損切り、2Rの利確、リスク基準の株数）と、欠損日や分割らしき値動きのデータ警告を出力します。Experimental | <span class="badge badge-free">API不要</span> |
 | **Stockbee Momentum Burst Screener** | Stockbee型の短期モメンタムバースト候補をスクリーニング。4%ブレイクアウト、ドルブレイクアウト、レンジ拡大トリガーをセットアップ品質・リスク幅で0-100点（A/B/Watch）評価。候補生成専用で technical-analyst / position-sizer に接続 | <span class="badge badge-api">FMP必須</span> <span class="badge badge-optional">ローカルJSON任意</span> |
 | **[Stockbee Exhaustion Hammer Screener]({{ '/ja/skills/stockbee-exhaustion-hammer-screener/' | relative_url }})** | Stockbee型の売り枯れハンマー候補をスクリーニング。流動性、直前モメンタム、押し目の深さ、undercut/reclaim、長い下ヒゲ、終値位置、ストップまでのリスクを評価する候補生成専用スキル | <span class="badge badge-api">FMP必須</span> <span class="badge badge-optional">ローカルJSON任意</span> |
 | **[Failed Rally Screener]({{ '/ja/skills/failed-rally-screener/' | relative_url }})** | 週足で過熱上昇した米国株・ETFを調整後から追跡し、戻りの失敗と、確定足での20日線・20週線割れを記録する。リサーチ用の監視リストで、建玉計算や発注はしない。実験的 | <span class="badge badge-optional">FMP任意</span> |
@@ -414,5 +416,6 @@ permalink: /ja/skill-catalog/
 | Volatility Target Sizer | - | - | - |
 | Weekly Performance Digest | - | - | - |
 | NSE Paper Trader | - | - | - |
+| NSE Swing Screener | - | - | - |
 
 「-」は不要を意味します。「必須」はそのプロバイダーなしでは実行できないこと、「推奨」は代替手段があるものの優先される経路であること、「任意」は機能強化にのみ使用することを意味します。

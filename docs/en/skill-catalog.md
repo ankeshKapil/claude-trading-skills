@@ -10,7 +10,7 @@ permalink: /en/skill-catalog/
 # Skill Catalog
 {: .no_toc }
 
-A comprehensive catalog of all 86 Claude Trading Skills organized by category. Badge indicators show API requirements at a glance.
+A comprehensive catalog of all 87 Claude Trading Skills organized by category. Badge indicators show API requirements at a glance.
 {: .fs-6 .fw-300 }
 
 > Use English skill names ("CANSLIM", "VCP", "FinViz", etc.) for best search results on this page.
@@ -93,6 +93,7 @@ A comprehensive catalog of all 86 Claude Trading Skills organized by category. B
 | `mt5-robot-tester` | `research_only` | — |
 | `news-reaction-failure-analyzer` | `workflow_step` | — |
 | `nse-paper-trader` | `standalone` | Self-contained paper-trading ledger for Indian cash equities; it reads its own price file and writes its own reports without consuming or producing other skills' report contracts. |
+| `nse-swing-screener` | `standalone` | Screens a saved NSE prices file on demand and writes its own report; the user chooses which candidates, if any, to record in the paper ledger. |
 | `options-strategy-advisor` | `standalone` | Provides self-contained options education, pricing, and scenario analysis. |
 | `pair-trade-screener` | `standalone` | Screens and analyzes pair-trade candidates as a self-contained tool. |
 | `parabolic-short-trade-planner` | `standalone` | Runs its own screening and conditional short-planning lifecycle. |
@@ -143,6 +144,7 @@ A comprehensive catalog of all 86 Claude Trading Skills organized by category. B
 | **[CANSLIM Screener]({{ '/en/skills/canslim-screener/' | relative_url }})** | Full 7-component CANSLIM growth stock scoring (C, A, N, S, L, I, M). Composite 0-100 ratings with bear market protection. Phase 3 implements 100% of O'Neil's methodology | <span class="badge badge-api">FMP Required</span> |
 | **[VCP Screener]({{ '/en/skills/vcp-screener/' | relative_url }})** | Detects Mark Minervini's Volatility Contraction Pattern on the S&P 500 or all US-listed stocks. Adds a broader setup-candidate tier (relaxed VCP, cup with handle, short base), a Focus List to read first, and a Breakouts Today table, with Finviz chart links | <span class="badge badge-api">FMP Required</span> |
 | **[Relative Strength Ranker]({{ '/en/skills/relative-strength-ranker/' | relative_url }})** | Ranks a complete declared US-stock roster using aligned adjusted prices, multi-period returns, and actual 0-100 percentiles. Preserves original ranks after display filters and audits coverage. Offline snapshot calculation with optional FMP acquisition; beta | <span class="badge badge-optional">FMP Optional</span> |
+| **[NSE Swing Screener]({{ '/en/skills/nse-swing-screener/' | relative_url }})** | Screens a watchlist of NSE stocks offline from a saved daily prices file (free, unofficial Yahoo Finance data via nse-paper-trader). Trend template, cross-sectional RS percentile and NIFTYBEES regime; flags tight bases near a pivot and pullbacks to the 20/50-day average, with paper trade plans (stop under the 10-day low, 2R target, risk-based shares) and data warnings for stale or split-like bars. Experimental | <span class="badge badge-free">No API</span> |
 | **[Stockbee Momentum Burst Screener]({{ '/en/skills/stockbee-momentum-burst-screener/' | relative_url }})** | Stockbee-style short-term momentum burst screening: 4% breakout, dollar breakout, and range-expansion triggers scored 0-100 (A/B/Watch) with setup-quality and risk-distance filters. Candidate generation only — routes survivors to technical-analyst and position-sizer | <span class="badge badge-api">FMP Required</span> <span class="badge badge-optional">Local JSON Optional</span> |
 | **[Stockbee Exhaustion Hammer Screener]({{ '/en/skills/stockbee-exhaustion-hammer-screener/' | relative_url }})** | Stockbee-style selling-exhaustion hammer screening for liquid stocks with prior momentum, pullback depth, undercut/reclaim behavior, long lower-wick reversal geometry, and risk-distance filters. Candidate generation only | <span class="badge badge-api">FMP Required</span> <span class="badge badge-optional">Local JSON Optional</span> |
 | **[Failed Rally Screener]({{ '/en/skills/failed-rally-screener/' | relative_url }})** | Tracks US stocks and ETFs after a heated weekly run-up and correction, flags failed rebounds and records daily and weekly 20-period SMA breakdowns on completed bars. Research watchlist only; no sizing or orders. Experimental | <span class="badge badge-optional">FMP Optional</span> |
@@ -417,5 +419,6 @@ A comprehensive catalog of all 86 Claude Trading Skills organized by category. B
 | Exit Manager | -- | -- | -- |
 | Trading Strategy Auditor | -- | -- | -- |
 | NSE Paper Trader | -- | -- | -- |
+| NSE Swing Screener | -- | -- | -- |
 
 "--" means not required. "Required" means the skill cannot run without that provider; "Recommended" means the provider is the preferred path but a fallback exists; "Optional" means it only enhances functionality.

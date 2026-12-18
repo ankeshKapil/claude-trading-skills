@@ -129,6 +129,7 @@ testpaths = [
     "skills/pair-trade-screener/scripts/tests",
     "skills/parabolic-short-trade-planner/scripts/tests",
     "skills/nse-paper-trader/scripts/tests",
+    "skills/nse-swing-screener/scripts/tests",
     "skills/pead-screener/scripts/tests",
     "skills/portfolio-manager/scripts/tests",
     "skills/position-sizer/scripts/tests",

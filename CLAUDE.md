@@ -276,6 +276,7 @@ The table below is **auto-generated** from `skills-index.yaml` by `scripts/gener
 | **Market News Analyst** | ❌ Not used | ❌ Not used | ❌ Not used | Web search / fetch |
 | **Market Top Detector** | ✅ Required | ❌ Not used | ❌ Not used | FMP index, ETF and stock data; an API key is required |
 | **NSE Paper Trader** | ❌ Not used | ❌ Not used | ❌ Not used | Free public Yahoo Finance chart endpoint, no key; unofficial, NSE/BSE daily OHLCV; Paper ledger is pure local calculation on a JSON file; works offline with --price |
+| **NSE Swing Screener** | ❌ Not used | ❌ Not used | ❌ Not used | Daily OHLCV JSON written by nse-paper-trader's fetch_nse_prices.py (free Yahoo Finance chart data, no key); must include NIFTYBEES and 221+ bars per stock; Standard-library screening engine; works offline |
 | **News Reaction Failure Analyzer** | ✅ Required | ❌ Not used | ❌ Not used | Historical EOD price data; per-symbol coverage varies (ETF proxy fallback documented) |
 | **Options Strategy Advisor** | 🟡 Optional | ❌ Not used | ❌ Not used | Financial Modeling Prep API |
 | **PEAD Screener** | ✅ Required | ❌ Not used | ❌ Not used | Financial Modeling Prep API |

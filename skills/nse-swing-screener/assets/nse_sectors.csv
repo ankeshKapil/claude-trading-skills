@@ -1,0 +1,138 @@
+# Approximate sector labels for the sample watchlist, compiled 2026-12-18.
+# Used only to spread the shortlist across sectors; edit as needed.
+symbol,sector
+ABB,Capital Goods
+ADANIENT,Infrastructure
+ADANIGREEN,Power
+ADANIPORTS,Infrastructure
+ADANIPOWER,Power
+ALKEM,Pharma
+AMBUJACEM,Cement & Materials
+APOLLOHOSP,Healthcare Services
+ASHOKLEY,Auto
+ASIANPAINT,Paints & Chemicals
+AUBANK,Banks
+AUROPHARMA,Pharma
+AXISBANK,Banks
+BAJAJ-AUTO,Auto
+BAJAJFINSV,Financial Services
+BAJAJHLDNG,Financial Services
+BAJFINANCE,Financial Services
+BANKBARODA,Banks
+BEL,Defence
+BHARATFORG,Auto Components
+BHARTIARTL,Telecom
+BHEL,Capital Goods
+BOSCHLTD,Auto Components
+BPCL,Oil & Gas
+BRITANNIA,FMCG
+BSE,Capital Markets
+CANBK,Banks
+CDSL,Capital Markets
+CGPOWER,Capital Goods
+CHOLAFIN,Financial Services
+CIPLA,Pharma
+COALINDIA,Metals & Mining
+COFORGE,IT
+COLPAL,FMCG
+CUMMINSIND,Capital Goods
+DABUR,FMCG
+DIVISLAB,Pharma
+DIXON,Consumer Discretionary
+DLF,Realty
+DMART,Consumer Discretionary
+DRREDDY,Pharma
+EICHERMOT,Auto
+ESCORTS,Auto
+ETERNAL,Internet
+FEDERALBNK,Banks
+GAIL,Oil & Gas
+GLENMARK,Pharma
+GODREJCP,FMCG
+GRASIM,Cement & Materials
+HAL,Defence
+HAVELLS,Consumer Discretionary
+HCLTECH,IT
+HDFCAMC,Capital Markets
+HDFCBANK,Banks
+HDFCLIFE,Insurance
+HEROMOTOCO,Auto
+HINDALCO,Metals & Mining
+HINDUNILVR,FMCG
+HINDZINC,Metals & Mining
+ICICIBANK,Banks
+ICICIGI,Insurance
+IDEA,Telecom
+IDFCFIRSTB,Banks
+INDHOTEL,Hotels & Travel
+INDIGO,Hotels & Travel
+INDUSINDBK,Banks
+INDUSTOWER,Telecom
+INFY,IT
+IOC,Oil & Gas
+IREDA,Financial Services
+IRFC,Financial Services
+ITC,FMCG
+JINDALSTEL,Metals & Mining
+JIOFIN,Financial Services
+JSWSTEEL,Metals & Mining
+KALYANKJIL,Consumer Discretionary
+KOTAKBANK,Banks
+LICI,Insurance
+LODHA,Realty
+LT,Capital Goods
+LUPIN,Pharma
+M&M,Auto
+MARICO,FMCG
+MARUTI,Auto
+MAXHEALTH,Healthcare Services
+MAZDOCK,Defence
+MFSL,Insurance
+MOTHERSON,Auto Components
+MPHASIS,IT
+MUTHOOTFIN,Financial Services
+NAUKRI,Internet
+NESTLEIND,FMCG
+NMDC,Metals & Mining
+NTPC,Power
+OFSS,IT
+ONGC,Oil & Gas
+PAGEIND,Consumer Discretionary
+PAYTM,Internet
+PERSISTENT,IT
+PFC,Financial Services
+PIDILITIND,Paints & Chemicals
+PNB,Banks
+POLICYBZR,Internet
+POLYCAB,Capital Goods
+POWERGRID,Power
+RECLTD,Financial Services
+RELIANCE,Oil & Gas
+SAIL,Metals & Mining
+SBILIFE,Insurance
+SBIN,Banks
+SHREECEM,Cement & Materials
+SHRIRAMFIN,Financial Services
+SIEMENS,Capital Goods
+SOLARINDS,Defence
+SUNPHARMA,Pharma
+SUZLON,Capital Goods
+TATACOMM,Telecom
+TATACONSUM,FMCG
+TATAPOWER,Power
+TATASTEEL,Metals & Mining
+TCS,IT
+TECHM,IT
+TIINDIA,Auto Components
+TITAN,Consumer Discretionary
+TMCV,Auto
+TMPV,Auto
+TORNTPHARM,Pharma
+TRENT,Consumer Discretionary
+TVSMOTOR,Auto
+ULTRACEMCO,Cement & Materials
+UNITDSPR,FMCG
+VBL,FMCG
+VEDL,Metals & Mining
+WIPRO,IT
+ZYDUSLIFE,Pharma

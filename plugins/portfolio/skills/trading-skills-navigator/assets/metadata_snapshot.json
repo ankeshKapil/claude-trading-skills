@@ -985,6 +985,31 @@
       "timeframe": "daily"
     },
     {
+      "category": "swing-opportunity",
+      "difficulty": "intermediate",
+      "display_name": "NSE Swing Screener",
+      "id": "nse-swing-screener",
+      "integrations": [
+        {
+          "id": "nse_prices_json",
+          "requirement": "required",
+          "type": "local_file"
+        },
+        {
+          "id": "local_calculation",
+          "requirement": "not_required",
+          "type": "calculation"
+        }
+      ],
+      "operational_role": {
+        "rationale": "Screens a saved NSE prices file on demand and writes its own report; the user chooses which candidates, if any, to record in the paper ledger.",
+        "type": "standalone"
+      },
+      "status": "experimental",
+      "summary": "Screens a watchlist of NSE stocks offline for long swing setups (tight bases near a pivot, pullbacks to the 20- or 50-day average) using a trend template, cross-sectional relative strength and the NIFTYBEES regime, and attaches paper trade plans with stop, target and risk-based share count.",
+      "timeframe": "daily"
+    },
+    {
       "category": "advanced-satellite",
       "difficulty": "advanced",
       "display_name": "Options Strategy Advisor",
