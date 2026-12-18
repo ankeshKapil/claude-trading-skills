@@ -1348,7 +1348,7 @@ skills:
   - id: manifoldbt
     type: calculation
     requirement: required
-    note: pip install manifoldbt; free tier covers this skill, no API key
+    note: pip install manifoldbt==0.36.1 (pinned); free tier covers this skill, no API key
   - id: ohlcv_file
     type: local_file
     requirement: required
